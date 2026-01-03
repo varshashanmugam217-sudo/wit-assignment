@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sweet Crumbs Bakery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{margin:0;font-family:Arial;background:#fff7f2;color:#4b2e2e}
+header{background:#f4b6a6;padding:15px 30px;display:flex;justify-content:space-between}
+nav a{margin-left:15px;text-decoration:none;font-weight:bold;color:#4b2e2e}
+
+.slider{height:350px;overflow:hidden}
+.slides{display:flex;width:300%;animation:slide 12s infinite}
+.slides img{width:100%;height:350px;object-fit:cover}
+
+@keyframes slide{
+0%{margin-left:0}
+33%{margin-left:-100%}
+66%{margin-left:-200%}
+100%{margin-left:0}
+}
+
+section{text-align:center;padding:40px}
+.menu{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}
+.item{background:#fff;width:230px;border-radius:10px;overflow:hidden;box-shadow:0 0 10px #ccc}
+.item img{width:100%;height:160px;object-fit:cover}
+.item h3{margin:10px 0 5px}
+.price{color:#d96c5f;font-weight:bold;margin-bottom:10px}
+
+footer{background:#f4b6a6;padding:15px;text-align:center}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sweet Crumbs Bakery</h1>
+<nav>
+<a href="#menu">Menu</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<! SLIDER>
+<div class="slider">
+<div class="slides">
+<img src="https://i.ibb.co/bRNR9TQG/bk1.jpg">
+<img src="https://i.ibb.co/Q7T1WkZt/bk3.webp" >
+<img src="https://i.ibb.co/QFyH34X0/bk4.jpg">
+</div>
+</div>
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="item">
+<img src="https://i.ibb.co/JR6XPsg1/Unknown.jpg">
+<h3>Chocolate Cake</h3>
+<p class="price">₹450</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/Tx8C2Gx2/cheesecake.jpg">
+<h3>Cheesecake</h3>
+<p class="price">₹520</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/d0Zz2Nsb/bread.jpg">
+<h3>Fresh Bread</h3>
+<p class="price">₹120</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/VWvmrPgd/croissant.jpg">
+<h3>Butter Croissant</h3>
+<p class="price">₹90</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/RTPd0nnV/cupcakes-new.jpg">
+<h3>Cupcakes (6 pcs)</h3>
+<p class="price">₹280</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/mrF6QzQd/donut.jpg" >
+<h3>Donuts</h3>
+<p class="price">₹180</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/rRX9whJN/muffin.jpg">
+<h3>Muffins</h3>
+<p class="price">₹150</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/gMtTVR9f/brownie.jpg">
+<h3>Chocolate Brownie</h3>
+<p class="price">₹160</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/zdcWf93/pastry-new.jpg">
+<h3>Pastry</h3>
+<p class="price">₹130</p>
+</div>
+
+<div class="item">
+<img src="https://i.ibb.co/k2M5bL8P/cookies.jpg">
+<h3>Cookies</h3>
+<p class="price">₹140</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: sweetcrumbs@bakery.com</p>
+<p>Phone: +91 1234567890</p>
+</section>
+
+<footer>© 2025 Sweet Crumbs Bakery</footer>
+
+</body>
+</html>
